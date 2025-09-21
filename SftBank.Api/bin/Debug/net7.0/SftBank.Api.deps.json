@@ -8,6 +8,8 @@
     ".NETCoreApp,Version=v7.0": {
       "SftBank.Api/1.0.0": {
         "dependencies": {
+          "AWSSDK.Core": "3.7.400.6",
+          "AWSSDK.SimpleNotificationService": "3.7.400.6",
           "Microsoft.AspNetCore.OpenApi": "7.0.20",
           "Microsoft.EntityFrameworkCore": "7.0.18",
           "Microsoft.EntityFrameworkCore.InMemory": "7.0.18",
@@ -15,6 +17,25 @@
         },
         "runtime": {
           "SftBank.Api.dll": {}
+        }
+      },
+      "AWSSDK.Core/3.7.400.6": {
+        "runtime": {
+          "lib/netcoreapp3.1/AWSSDK.Core.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.400.6"
+          }
+        }
+      },
+      "AWSSDK.SimpleNotificationService/3.7.400.6": {
+        "dependencies": {
+          "AWSSDK.Core": "3.7.400.6"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/AWSSDK.SimpleNotificationService.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.7.400.6"
+          }
         }
       },
       "Microsoft.AspNetCore.OpenApi/7.0.20": {
@@ -153,6 +174,20 @@
       "type": "project",
       "serviceable": false,
       "sha512": ""
+    },
+    "AWSSDK.Core/3.7.400.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-njy8/xeyeQTSRWxXPkOSnedqf4dkXV2MEOPespul8AOhEBCkJTW/E65Wkh8q2PgqCXKeWMa30E+EpU93jg4DIg==",
+      "path": "awssdk.core/3.7.400.6",
+      "hashPath": "awssdk.core.3.7.400.6.nupkg.sha512"
+    },
+    "AWSSDK.SimpleNotificationService/3.7.400.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5J+Yo+shrAAQaFHWkF4F4hYvyRRBoFobxaFqOPIhd02DkXFvYJbe8KjLFFj98n88HE/bltJayoRsG+p7AzWUgw==",
+      "path": "awssdk.simplenotificationservice/3.7.400.6",
+      "hashPath": "awssdk.simplenotificationservice.3.7.400.6.nupkg.sha512"
     },
     "Microsoft.AspNetCore.OpenApi/7.0.20": {
       "type": "package",

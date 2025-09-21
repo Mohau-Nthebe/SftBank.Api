@@ -34,3 +34,5 @@
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/obj/Debug/net7.0/SftBank.Api.pdb
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/obj/Debug/net7.0/SftBank.Api.genruntimeconfig.cache
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/obj/Debug/net7.0/ref/SftBank.Api.dll
+/Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/AWSSDK.Core.dll
+/Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/AWSSDK.SimpleNotificationService.dll

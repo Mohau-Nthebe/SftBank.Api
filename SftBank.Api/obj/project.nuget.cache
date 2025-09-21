@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "YP682SFDlXU=",
+  "dgSpecHash": "0YSKzY7ZWqE=",
   "success": true,
   "projectFilePath": "/Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/SftBank.Api.csproj",
   "expectedPackageFiles": [
+    "/Users/mohaunthebe/.nuget/packages/awssdk.core/3.7.400.6/awssdk.core.3.7.400.6.nupkg.sha512",
+    "/Users/mohaunthebe/.nuget/packages/awssdk.simplenotificationservice/3.7.400.6/awssdk.simplenotificationservice.3.7.400.6.nupkg.sha512",
     "/Users/mohaunthebe/.nuget/packages/microsoft.aspnetcore.openapi/7.0.20/microsoft.aspnetcore.openapi.7.0.20.nupkg.sha512",
     "/Users/mohaunthebe/.nuget/packages/microsoft.entityframeworkcore/7.0.18/microsoft.entityframeworkcore.7.0.18.nupkg.sha512",
     "/Users/mohaunthebe/.nuget/packages/microsoft.entityframeworkcore.abstractions/7.0.18/microsoft.entityframeworkcore.abstractions.7.0.18.nupkg.sha512",
