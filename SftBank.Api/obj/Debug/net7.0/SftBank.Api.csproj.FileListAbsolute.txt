@@ -6,6 +6,9 @@
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/SftBank.Api.dll
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/SftBank.Api.pdb
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Microsoft.EntityFrameworkCore.dll
+/Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Microsoft.EntityFrameworkCore.InMemory.dll
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Microsoft.OpenApi.dll
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/mohaunthebe/Desktop/ProjectsOnDesktop/SftBank/SftBank.Api/bin/Debug/net7.0/Swashbuckle.AspNetCore.SwaggerGen.dll
