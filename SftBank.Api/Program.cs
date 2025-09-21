@@ -10,6 +10,8 @@ builder.Services.AddSwaggerGen();
 builder.Services.AddDbContext<SftBankDbContext>(opt =>
     opt.UseInMemoryDatabase("SftBankDb"));
 
+builder.Services.AddScoped<IAccountRepository, AccountRepository>();
+
 var app = builder.Build();
 
 if (app.Environment.IsDevelopment())
