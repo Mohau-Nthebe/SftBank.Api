@@ -24,7 +24,7 @@ public sealed class SnsEventPublisher : IEventPublisher
 
         var region = RegionEndpoint.GetBySystemName(_opts.AwsRegion);
 
-        // Dev: use sample keys if present. Prod: rely on default credential chain (IRSA / env).
+        // Sample keys in config.
         if (!string.IsNullOrWhiteSpace(_opts.AwsAccessKey) &&
             !string.IsNullOrWhiteSpace(_opts.AwsSecretKey))
         {
